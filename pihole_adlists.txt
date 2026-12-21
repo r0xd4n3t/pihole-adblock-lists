@@ -3,9 +3,9 @@
 # Contact: r0xd4n3t
 # Homepage: https://github.com/r0xd4n3t
 # Donation: https://ko-fi.com/r0xd4n3t
-# Last modified: 22-12-2026 12:00:44 AM
+# Last modified: 22-12-2026 01:39:11 AM
 # License: MIT license
-# Total Lines: 3160690 lines
+# Total Lines: 3160689 lines
 
 0----q.tumblr.com
 0--0-0-0apache-metric-ejemplo.supertms.com
@@ -1035406,7 +1035406,6 @@ fchat1.cas-program.site
 fchatgpt-ai-typing-simulation-2025.pages.dev
 fchatgpttestnow.top
 fchdommes.pl
-fcheats.com
 fcheck.cc
 fcheng.top
 fchgjvhkb20.blogspot.com
